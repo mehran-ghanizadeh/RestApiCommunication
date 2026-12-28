@@ -1,0 +1,2 @@
+﻿namespace RestApiCommunication.Model.Delegates;
+public delegate RestApiAccessToken RestApiAccessTokenDelegate(bool forceOverwrite);

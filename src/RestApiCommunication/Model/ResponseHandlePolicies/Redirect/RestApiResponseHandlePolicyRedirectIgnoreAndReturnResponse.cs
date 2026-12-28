@@ -1,0 +1,3 @@
+﻿namespace RestApiCommunication.Model.ResponseHandlePolicies.Redirect;
+
+public class RestApiResponseHandlePolicyRedirectIgnoreAndReturnResponse : RestApiResponseHandlePolicyRedirect { }

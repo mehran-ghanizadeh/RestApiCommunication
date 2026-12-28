@@ -1,0 +1,6 @@
+﻿using RestApiCommunication.Model.TransmitOptions;
+
+namespace RestApiCommunication.Model.Delegates;
+
+public delegate HttpResponseMessage RestApiLowLevelTransmitDelegate(HttpRequestMessage request, RestApiClientOptions options, RestApiTransmitOptions transmitOptions);
+public delegate Task<HttpResponseMessage> RestApiLowLevelTransmitDelegateAsync(HttpRequestMessage request, RestApiClientOptions options, RestApiTransmitAsyncOptions transmitOptions, CancellationToken cancellationToken = default);

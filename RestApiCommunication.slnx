@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/RestApiCommunication/RestApiCommunication.csproj" />
+  <Project Path="tests/RestApiCommunication.Tests/RestApiCommunication.Tests.csproj" />
+</Solution>

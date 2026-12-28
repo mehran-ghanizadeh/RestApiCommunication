@@ -1,0 +1,9 @@
+<Project>
+	<PropertyGroup>
+		<!-- RestApiCommunication was written without nullable reference types or implicit usings. -->
+		<Nullable>disable</Nullable>
+		<ImplicitUsings>disable</ImplicitUsings>
+			<!-- SYSLIB0014 (ServicePointManager) is suppressed in the source repository as well. -->
+		<NoWarn>$(NoWarn);SYSLIB0014</NoWarn>
+	</PropertyGroup>
+</Project>

@@ -1,0 +1,3 @@
+﻿namespace RestApiCommunication.Model.ResponseHandlePolicies.UnauthorizedAccess;
+
+public class RestApiResponseHandlePolicyUnauthorizedAccessIgnoreAndReturnResponse : RestApiResponseHandlePolicyUnauthorizedAccess { }
