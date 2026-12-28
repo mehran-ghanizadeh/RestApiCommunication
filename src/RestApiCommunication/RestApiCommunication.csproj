@@ -7,6 +7,23 @@
 		<GenerateDocumentationFile>false</GenerateDocumentationFile>
 	</PropertyGroup>
 
+	<PropertyGroup>
+		<PackageId>RestApiCommunication</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Mehran Ghanizadeh</Authors>
+		<Description>Standalone .NET REST API communication library with typed JSON/XML/SOAP/GraphQL serialization, retry/redirect/401 policies, sensitive data masking, cURL synthesis, and an interactive ASP.NET Core HTML log viewer.</Description>
+		<PackageTags>rest;http;httpclient;api;client;logging;masking;retry;redirect;soap;xml;json;graphql;aspnet</PackageTags>
+		<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageProjectUrl>https://github.com/mehran-ghanizadeh/RestApiCommunication</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/mehran-ghanizadeh/RestApiCommunication</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+	</PropertyGroup>
+
 	<ItemGroup>
 		<!-- LogViewer/ hosts an ASP.NET Core middleware next to the extensions that write the log
 		     format it reads. -->
@@ -19,6 +36,11 @@
 
 	<ItemGroup>
 		<InternalsVisibleTo Include="RestApiCommunication.Tests" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\README.md" Pack="true" PackagePath="\" />
+		<None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
 	</ItemGroup>
 
 </Project>

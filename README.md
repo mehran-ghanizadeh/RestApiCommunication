@@ -37,7 +37,21 @@ sensitive-value masking, cURL reproduction, and an interactive HTML log viewer.
 
 ## Installation
 
-The library is consumed as a project reference:
+Install the package from [NuGet.org](https://www.nuget.org/packages/RestApiCommunication):
+
+```bash
+dotnet add package RestApiCommunication
+```
+
+Or add a package reference to your project file:
+
+```xml
+<ItemGroup>
+  <PackageReference Include="RestApiCommunication" Version="1.0.0" />
+</ItemGroup>
+```
+
+Alternatively, the library can be consumed directly from source as a project reference:
 
 ```xml
 <ItemGroup>
@@ -469,4 +483,4 @@ The test project uses xUnit v3. `IHttpMessageInspector.CustomTransmitDelegate` /
 
 ## License
 
-No license has been chosen yet.
+This project is licensed under the [Apache License 2.0](LICENSE).
