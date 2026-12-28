@@ -99,7 +99,7 @@ dotnet add package RestApiCommunication
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="RestApiCommunication" Version="1.0.0" />
+  <PackageReference Include="RestApiCommunication" Version="1.0.1" />
 </ItemGroup>
 ```
 

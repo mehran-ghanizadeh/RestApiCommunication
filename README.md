@@ -104,7 +104,7 @@ Or add a package reference to your project file:
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="RestApiCommunication" Version="1.0.0" />
+  <PackageReference Include="RestApiCommunication" Version="1.0.1" />
 </ItemGroup>
 ```
 
