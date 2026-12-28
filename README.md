@@ -1,4 +1,4 @@
-**Language:** English | [فارسی (Persian)](README.fa.md)
+**Language:** English | [فارسی (Persian)](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/README.fa.md)
 
 # RestApiCommunication
 
@@ -104,7 +104,7 @@ Or add a package reference to your project file:
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="RestApiCommunication" Version="1.0.2" />
+  <PackageReference Include="RestApiCommunication" Version="1.0.3" />
 </ItemGroup>
 ```
 
@@ -690,7 +690,7 @@ options.AdditionalRequestHeaders.Add(new RestApiHeader("X-Correlation-Id", corre
   `[JsonIgnore]` skips it, and `[RestApiQueryStringNameOnly]` emits a bare flag (`&flag`).
 - **Raw** — `RestApiSerializerType.Custom` sends whatever `ISerializable.Serialize()` returns.
 
-Full details and samples: [docs/serialization.md](docs/serialization.md).
+Full details and samples: [docs/serialization.md](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/serialization.md).
 
 ## Authentication reference
 
@@ -719,7 +719,7 @@ Authentication = new RestApiNetworkCredentialAuthentication("user", "password", 
 ```
 
 `RestApiAsyncBearerAccessTokenAuthentication` takes an asynchronous token delegate and works with the
-asynchronous transmit methods only. See [docs/policies-and-error-handling.md](docs/policies-and-error-handling.md#authentication).
+asynchronous transmit methods only. See [docs/policies-and-error-handling.md](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/policies-and-error-handling.md#authentication).
 
 ## Response-handle policies reference
 
@@ -756,7 +756,7 @@ options.ResponseHandlePolicyList.Add(
         customValidator: body => body.Contains("\"status\":\"pending\"")));
 ```
 
-See [docs/policies-and-error-handling.md](docs/policies-and-error-handling.md).
+See [docs/policies-and-error-handling.md](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/policies-and-error-handling.md).
 
 ## Exception-handle policies reference
 
@@ -888,7 +888,7 @@ public sealed class LoggedClient : RestApiClientAbstractWrapper
 }
 ```
 
-See [docs/logging-and-masking.md](docs/logging-and-masking.md).
+See [docs/logging-and-masking.md](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/logging-and-masking.md).
 
 ## HTML log viewer
 
@@ -910,7 +910,7 @@ wrap controls. It remembers the chosen theme, font and wrap mode in the browser'
 keys `restapi-log-theme`, `restapi-log-font` and `restapi-log-wrap`. Append `?raw` to get the
 original text.
 
-See [docs/html-log-viewer.md](docs/html-log-viewer.md).
+See [docs/html-log-viewer.md](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/html-log-viewer.md).
 
 ## Testing
 
@@ -934,7 +934,7 @@ through a test subclass or set it in the constructor).
 ## NuGet package and releases
 
 The package is published to NuGet.org by the GitHub Actions workflow
-[`.github/workflows/publish-nuget.yml`](.github/workflows/publish-nuget.yml):
+[`.github/workflows/publish-nuget.yml`](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/.github/workflows/publish-nuget.yml):
 
 - It runs when a tag matching `v*` is pushed, or manually through **workflow_dispatch** with an optional
   `version` input.
@@ -964,14 +964,14 @@ The test project uses xUnit v3.
 
 ## Detailed guides
 
-- [Architecture](docs/architecture.md) — layers, the wrapper, the transport, request/response models, scopes.
-- [Serialization and content types](docs/serialization.md) — JSON, XML, SOAP, GraphQL, form, query string, raw content.
-- [Policies and error handling](docs/policies-and-error-handling.md) — authentication, retry, redirect, 401, exception policies, timeouts.
-- [Logging, cURL synthesis and masking](docs/logging-and-masking.md) — inspectors, capture format, masking, cURL, `CacheLog`.
-- [HTML log viewer](docs/html-log-viewer.md) — middleware, options, rendering, browser preferences.
+- [Architecture](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/architecture.md) — layers, the wrapper, the transport, request/response models, scopes.
+- [Serialization and content types](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/serialization.md) — JSON, XML, SOAP, GraphQL, form, query string, raw content.
+- [Policies and error handling](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/policies-and-error-handling.md) — authentication, retry, redirect, 401, exception policies, timeouts.
+- [Logging, cURL synthesis and masking](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/logging-and-masking.md) — inspectors, capture format, masking, cURL, `CacheLog`.
+- [HTML log viewer](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/docs/html-log-viewer.md) — middleware, options, rendering, browser preferences.
 
-Persian versions: [README.fa.md](README.fa.md).
+Persian versions: [README.fa.md](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/README.fa.md).
 
 ## License
 
-This project is licensed under the [Apache License 2.0](LICENSE).
+This project is licensed under the [Apache License 2.0](https://github.com/mehran-ghanizadeh/RestApiCommunication/blob/main/LICENSE).
