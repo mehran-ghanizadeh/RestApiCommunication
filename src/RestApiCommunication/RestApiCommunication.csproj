@@ -9,7 +9,7 @@
 
 	<PropertyGroup>
 		<PackageId>RestApiCommunication</PackageId>
-		<Version>1.0.1</Version>
+		<Version>1.0.2</Version>
 		<Authors>Mehran Ghanizadeh</Authors>
 		<Description>Standalone .NET REST API communication library with typed JSON/XML/SOAP/GraphQL serialization, retry/redirect/401 policies, sensitive data masking, cURL synthesis, and an interactive ASP.NET Core HTML log viewer.</Description>
 		<PackageTags>rest;http;httpclient;api;client;logging;masking;retry;redirect;soap;xml;json;graphql;aspnet</PackageTags>
